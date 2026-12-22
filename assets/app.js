@@ -20,10 +20,11 @@
   var UGLE_DOC_URL = "https://drive.google.com/file/d/1taK4-_1Lhn_Anq8r-OJTJQvV6BrJjemy/view?usp=sharing";
   var TIMELINE_DOCS = {
     1: { src: "assets/documents/ugle-recognition-1993.jpg", url: UGLE_DOC_URL, cap: "ugleDocCap" },
+    2: { src: "assets/documents/spain-recognition-1993.jpg", url: "https://drive.google.com/file/d/1PqIHzVw_rzl23S7o_URKXiQN0kEWZ7vg/view", cap: "spainDocCap", action: "recognitionDocLink" },
     5: { src: "assets/documents/ireland-recognition-1994.jpg", url: "assets/documents/ireland-recognition-1994.jpg", cap: "ireDocCap" },
     6: { src: "assets/documents/scotland-recognition-1995.jpg", url: "assets/documents/scotland-recognition-1995.jpg", cap: "scotDocCap" },
-    7: { url: "https://drive.google.com/file/d/1q2tKZ_cxuB4kuSO2F-M8lzutn6_fzsWz/view", cap: "saDocCap", action: "treatyDocLink" },
-    8: { url: "https://drive.google.com/file/d/1rPkDLlrj0JPyJrwarsyl7NFNk8odIuKE/view", cap: "ecuDocCap", action: "recognitionDocLink" }
+    7: { src: "assets/documents/south-africa-recognition-2025.jpg", url: "https://drive.google.com/file/d/1q2tKZ_cxuB4kuSO2F-M8lzutn6_fzsWz/view", cap: "saDocCap", action: "treatyDocLink" },
+    8: { src: "assets/documents/ecuador-recognition.jpg", url: "https://drive.google.com/file/d/1rPkDLlrj0JPyJrwarsyl7NFNk8odIuKE/view", cap: "ecuDocCap", action: "treatyDocLink" }
   };
   var CH_IDS = ["summary", "principles", "origin", "recognition", "today", "temples", "register", "charity", "attestation"];
   var STAMPS = ["sheet-figure", "stamp-parthenon", "stamp-figure", "sheet-parthenon"];
