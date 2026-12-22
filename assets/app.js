@@ -21,6 +21,7 @@
   var TIMELINE_DOCS = {
     1: { src: "assets/documents/ugle-recognition-1993.jpg", url: UGLE_DOC_URL, cap: "ugleDocCap" },
     2: { src: "assets/documents/spain-recognition-1993.jpg", url: "https://drive.google.com/file/d/1PqIHzVw_rzl23S7o_URKXiQN0kEWZ7vg/view", cap: "spainDocCap", action: "recognitionDocLink" },
+    3: { src: "assets/documents/italy-recognition-request-1993.jpg", url: "https://drive.google.com/file/d/1SfTusj0NnSVi7keJiEA6FGrE6DKOqgxu/view", cap: "italyDocCap", action: "italyDocLink" },
     5: { src: "assets/documents/ireland-recognition-1994.jpg", url: "assets/documents/ireland-recognition-1994.jpg", cap: "ireDocCap" },
     6: { src: "assets/documents/scotland-recognition-1995.jpg", url: "assets/documents/scotland-recognition-1995.jpg", cap: "scotDocCap" },
     7: { src: "assets/documents/south-africa-recognition-2025.jpg", url: "https://drive.google.com/file/d/1q2tKZ_cxuB4kuSO2F-M8lzutn6_fzsWz/view", cap: "saDocCap", action: "treatyDocLink" },
