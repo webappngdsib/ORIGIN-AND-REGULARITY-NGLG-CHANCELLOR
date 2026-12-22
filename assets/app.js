@@ -16,12 +16,15 @@
   // Timeline entries (by position): 8 Sep 1993 UGLE, 1 Oct 1994 Ireland, 4 May 1995 Scotland
   var TIMELINE_EMBLEMS = { 1: "ugle", 5: "ireland", 6: "scotland" };
   var REGISTER_EMBLEMS = { 1: "ireland", 2: "scotland" };
-  // Supporting document for a timeline entry (by position): 1993 UGLE recognition letter
+  // Supporting documents for timeline entries (by position).
   var UGLE_DOC_URL = "https://drive.google.com/file/d/1taK4-_1Lhn_Anq8r-OJTJQvV6BrJjemy/view?usp=sharing";
   var TIMELINE_DOCS = {
     1: { src: "assets/documents/ugle-recognition-1993.jpg", url: UGLE_DOC_URL, cap: "ugleDocCap" },
+    2: { src: "assets/documents/spain-recognition-1993.jpg", url: "https://drive.google.com/file/d/1PqIHzVw_rzl23S7o_URKXiQN0kEWZ7vg/view", cap: "spainDocCap", action: "recognitionDocLink" },
     5: { src: "assets/documents/ireland-recognition-1994.jpg", url: "assets/documents/ireland-recognition-1994.jpg", cap: "ireDocCap" },
-    6: { src: "assets/documents/scotland-recognition-1995.jpg", url: "assets/documents/scotland-recognition-1995.jpg", cap: "scotDocCap" }
+    6: { src: "assets/documents/scotland-recognition-1995.jpg", url: "assets/documents/scotland-recognition-1995.jpg", cap: "scotDocCap" },
+    7: { src: "assets/documents/south-africa-recognition-2025.jpg", url: "https://drive.google.com/file/d/1q2tKZ_cxuB4kuSO2F-M8lzutn6_fzsWz/view", cap: "saDocCap", action: "treatyDocLink" },
+    8: { src: "assets/documents/ecuador-recognition.jpg", url: "https://drive.google.com/file/d/1rPkDLlrj0JPyJrwarsyl7NFNk8odIuKE/view", cap: "ecuDocCap", action: "treatyDocLink" }
   };
   var CH_IDS = ["summary", "principles", "origin", "recognition", "today", "temples", "register", "charity", "attestation"];
   var STAMPS = ["sheet-figure", "stamp-parthenon", "stamp-figure", "sheet-parthenon"];
@@ -112,9 +115,10 @@
       var doc = TIMELINE_DOCS[k];
       var text = doc ? '<a class="tl-link" href="' + doc.url + '" target="_blank" rel="noopener">' + esc(x[1]) + "</a>" : esc(x[1]);
       var body = '<div class="yr">' + esc(x[0]) + "</div><p>" + text + "</p>";
-      if (doc) body += '<a class="tl-doc" href="' + doc.url + '" target="_blank" rel="noopener"><img src="' + doc.src +
-        '" alt="' + esc(T[doc.cap]) + '"><span class="tl-doc-cap"><em>' + esc(T[doc.cap]) +
-        '</em><span class="tl-doc-go">' + esc(T.ugleDocLink) + " ↗</span></span></a>";
+      if (doc) body += '<a class="tl-doc" href="' + doc.url + '" target="_blank" rel="noopener">' +
+        (doc.src ? '<img src="' + doc.src + '" alt="' + esc(T[doc.cap]) + '">' : '') +
+        '<span class="tl-doc-cap"><em>' + esc(T[doc.cap]) +
+        '</em><span class="tl-doc-go">' + esc(T[doc.action || "ugleDocLink"]) + " ↗</span></span></a>";
       if (!em) return "<li>" + body + "</li>";
       return '<li class="has-emblem"><div class="tl-text">' + body + '</div><img class="tl-emblem" src="' + EMBLEMS[em].src +
         '" alt="' + esc(EMBLEMS[em].alt) + '"></li>';
