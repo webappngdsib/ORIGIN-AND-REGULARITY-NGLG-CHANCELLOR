@@ -13,6 +13,7 @@
 <link rel="stylesheet" href="assets/style.css">
 <style id="pageRunStyle"></style>
 <link rel="stylesheet" href="assets/locales.css">
+<link rel="stylesheet" href="assets/news.css?v=20261222-corfu-news">
 </head>
 <body>
 
@@ -50,12 +51,44 @@
     <p class="cover-sub" data-t="coverSub"></p>
     <ul class="cover-meta" data-list="coverMeta"></ul>
     <div class="cover-stats" id="coverStats"></div>
+    <a class="news-cover-link no-print" href="#news" data-t="corfuCoverLink">Latest news · Corfu, 19 December 2026</a>
     <div class="cover-issued">
       <span data-t="coverIssued"></span>
       <strong>RW. Bro Dimitrios Skiadopoulos</strong>
       <em data-t="attSign"></em>
     </div>
   </div>
+</section>
+
+<!-- ============ NEWS ============ -->
+<section class="page news-page no-print" id="news" aria-labelledby="corfu-news-title">
+  <article>
+    <header class="news-mast">
+      <div class="news-meta"><span data-t="corfuNewsNav">News</span><time datetime="2026-12-19" data-t="corfuDate">19 December 2026</time></div>
+      <h2 id="corfu-news-title" data-t="corfuTitle">Semi-Annual Grand Communication in Corfu</h2>
+      <p data-t="corfuSubtitle">National Grand Lodge of Greece · Corfu, Greece</p>
+    </header>
+    <a class="news-hero" href="assets/photos/news/corfu-2026/5Z5A0424.webp" target="_blank" rel="noopener"><img src="assets/photos/news/corfu-2026/5Z5A0424.webp" width="2048" height="1365" loading="eager" decoding="async" alt=""><span data-t="corfuHeroCaption">The Grand Communication assembled in Corfu</span></a>
+    <div class="news-body">
+      <p class="news-lead" data-t="corfuLead">On Saturday, 19 December 2026, the National Grand Lodge of Greece held its Semi-Annual Grand Communication on the historic island of Corfu. The gathering brought Brethren together in a spirit of ceremonial dignity, fellowship and commitment to the principles of Regular Freemasonry.</p>
+      <h3 data-t="corfuGuests">Distinguished international guests</h3>
+      <p data-t="corfuGuestsIntro">The Grand Communication was honoured by the presence of distinguished guests from sister Grand Lodges:</p>
+      <div class="news-guests">
+        <div class="news-guest"><span class="news-country" aria-hidden="true">🇪🇪</span><strong data-t="corfuEstonia">Grand Lodge of Estonia</strong><span class="news-rank" data-t="corfuEstoniaRank">Grand Master</span></div>
+        <div class="news-guest"><span class="news-country" aria-hidden="true">🇮🇹</span><strong data-t="corfuItaly">Regular Grand Lodge of Italy</strong><span class="news-rank" data-t="corfuItalyRank">Grand Secretary</span></div>
+        <div class="news-guest"><span class="news-country" aria-hidden="true">🇦🇱</span><strong data-t="corfuAlbania">Grand Lodge of Albania</strong><span class="news-rank" data-t="corfuAlbaniaRank">Represented at the Communication</span></div>
+      </div>
+      <p data-t="corfuClosing">Their presence underscored the enduring bonds of amity and cooperation between the National Grand Lodge of Greece and its sister Grand Lodges, reaffirming the spirit of Freemasonry without borders.</p>
+      <h3 class="news-gallery-heading" data-t="corfuGalleryTitle">Moments from the Grand Communication</h3>
+      <div class="news-gallery">
+        <a class="news-photo" href="assets/photos/news/corfu-2026/5Z5A9961.webp" target="_blank" rel="noopener"><img src="assets/photos/news/corfu-2026/5Z5A9961.webp" width="2048" height="1365" loading="lazy" decoding="async" alt=""><span data-t="corfuPhoto0">The ceremonial procession</span></a>
+        <a class="news-photo" href="assets/photos/news/corfu-2026/5Z5A9992.webp" target="_blank" rel="noopener"><img src="assets/photos/news/corfu-2026/5Z5A9992.webp" width="2048" height="1365" loading="lazy" decoding="async" alt=""><span data-t="corfuPhoto3">The ceremonial entrance</span></a>
+        <a class="news-photo" href="assets/photos/news/corfu-2026/5Z5A9898.webp" target="_blank" rel="noopener"><img src="assets/photos/news/corfu-2026/5Z5A9898.webp" width="2048" height="1365" loading="lazy" decoding="async" alt=""><span data-t="corfuPhoto2">Brotherhood and fellowship</span></a>
+        <a class="news-photo" href="assets/photos/news/corfu-2026/5Z5A0052.webp" target="_blank" rel="noopener"><img src="assets/photos/news/corfu-2026/5Z5A0052.webp" width="2048" height="1365" loading="lazy" decoding="async" alt=""><span data-t="corfuPhoto4">Grand Officers in ceremonial regalia</span></a>
+        <a class="news-photo" href="assets/photos/news/corfu-2026/5Z5A0592.webp" target="_blank" rel="noopener"><img src="assets/photos/news/corfu-2026/5Z5A0592.webp" width="2048" height="1365" loading="lazy" decoding="async" alt=""><span data-t="corfuPhoto5">A moment of fraternal exchange</span></a>
+      </div>
+    </div>
+  </article>
 </section>
 
 <!-- ============ CONTENTS ============ -->
@@ -336,7 +369,8 @@
 <script src="assets/gate.js"></script>
 <script src="assets/i18n-he-ja.js?v=20261222-recognition-previews"></script>
 <script src="assets/locale-support.js"></script>
-<script src="assets/app.js?v=20261222-recognition-previews"></script>
+<script src="assets/news-i18n.js?v=20261222-corfu-news"></script>
+<script src="assets/app.js?v=20261222-corfu-news"></script>
 </body>
 </html>
 
