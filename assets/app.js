@@ -81,7 +81,7 @@
     for (var c = 0; c < chs.length; c++) chs[c].querySelector(".ch-num").textContent = T.chapter + " " + chs[c].dataset.ch;
 
     // nav + contents
-    $("navLinks").innerHTML = CH_IDS.map(function (id, k) { return '<a href="#' + id + '">' + esc(T.nav[k]) + "</a>"; }).join("");
+    $("navLinks").innerHTML = '<a class="news-nav-link" href="#news">' + esc(T.corfuNewsNav || "News") + '</a>' + CH_IDS.map(function (id, k) { return '<a href="#' + id + '">' + esc(T.nav[k]) + "</a>"; }).join("");
     var toc = "";
     for (var t = 0; t < chs.length; t++) {
       var h2 = chs[t].querySelector("h2").textContent;
